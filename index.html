@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nihal Suryawanshi | Video Editor &amp; Graphic Designer</title>
+  <meta name="description" content="Portfolio of Nihal Suryawanshi, video editor, motion designer and graphic designer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,600..800,100,1&family=Manrope:wght@400;500;600;700&family=Monoton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Hide hero pieces until the GSAP intro runs (skipped for reduced motion; failsafe after 2.5s)
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('anim-pending');
+      setTimeout(function () { document.documentElement.classList.remove('anim-pending'); }, 2500);
+    }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-li" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.35h-4v-4.74c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.83h-4z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.1V8.9L15.5 12z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="#top">Nihal Suryawanshi</a>
+    <ul>
+      <li><a href="#about">About me</a></li>
+      <li><a href="#resume">Experience</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a class="btn-pill" href="#contact">Get in touch</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-stage wrap" id="top">
+    <h1 class="hero-word" aria-label="Portfolio"><span class="ch" aria-hidden="true">P</span><span class="ch" aria-hidden="true">O</span><span class="ch" aria-hidden="true">R</span><span class="ch" aria-hidden="true">T</span><span class="ch" aria-hidden="true">F</span><span class="ch" aria-hidden="true">O</span><span class="ch" aria-hidden="true">L</span><span class="ch" aria-hidden="true">I</span><span class="ch" aria-hidden="true">O</span></h1>
+
+    <div class="hero-echo" aria-hidden="true">
+      <span>PORTFOLIO</span>
+      <span>PORTFOLIO</span>
+      <span>PORTFOLIO</span>
+    </div>
+
+    <figure class="photo hero-photo" data-label="Hero photo · assets/hero.jpg (3:4)">
+      <img src="assets/hero.jpg" alt="Portrait of Nihal Suryawanshi" onerror="this.remove()">
+      <span class="glare" aria-hidden="true"></span>
+    </figure>
+
+
+    <ul class="hero-socials">
+      <li><a href="https://www.linkedin.com/in/nihalsuryawanshi" target="_blank" rel="noopener" aria-label="LinkedIn: nihalsuryawanshi"><svg aria-hidden="true"><use href="#i-li"/></svg>nihalsuryawanshi</a></li>
+      <li><a href="https://www.instagram.com/nihal_aep" target="_blank" rel="noopener" aria-label="Instagram: @nihal_aep"><svg aria-hidden="true"><use href="#i-ig"/></svg>@nihal_aep</a></li>
+      <li><a href="https://youtube.com/@nihal_cc" target="_blank" rel="noopener" aria-label="YouTube: @nihal_cc"><svg aria-hidden="true"><use href="#i-yt"/></svg>@nihal_cc</a></li>
+    </ul>
+  </div>
+
+  <a class="scroll-cue" href="#about">Scroll<br>down</a>
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <h2 class="hello">Hello,<br>I’m Nihal!</h2>
+      <p>I’m a video editor and graphic designer based in Bhopal, India. I edit talking-head videos, animate motion graphics and design packaging and brand visuals. I’m currently a full-time video editor at TechXR.</p>
+      <a class="li-pill" href="https://www.linkedin.com/in/nihalsuryawanshi" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-li"/></svg>
+        linkedin.com/in/nihalsuryawanshi
+      </a>
+    </div>
+
+    <div class="about-visual">
+      <div class="cutout-frame">
+        <div class="cutout-circle"></div>
+        <figure class="photo cutout" data-label="Cut-out photo · assets/portrait.png (transparent)">
+          <img src="assets/portrait.png" alt="Nihal Suryawanshi" onerror="this.remove()">
+        </figure>
+        <span class="tag tag-a">Open to freelance</span>
+        <span class="tag tag-b">Indian</span>
+      </div>
+
+      <address class="contact-card" id="contact-card">
+        <h3>Contact</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Bhopal, Madhya Pradesh, India</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><a href="mailto:nihaledits16@gmail.com">nihaledits16@gmail.com</a></li>
+        </ul>
+      </address>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME: education + skills ============ -->
+<section class="resume" id="resume">
+  <div class="wrap resume-grid">
+    <div class="edu">
+      <h2 class="sec-title">Education</h2>
+      <ol class="timeline">
+        <li>
+          <span class="mark" aria-hidden="true"></span>
+          <span class="yr">2025–2028</span>
+          <div>
+            <p class="t-title">BSc in Graphics and Animation</p>
+            <p class="t-sub">Makhanlal Chaturvedi National University of Journalism and Communication (MCNUJC)</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="skills">
+      <h2 class="sec-title">Technical skills</h2>
+      <div class="skills-cols">
+        <div>
+          <h3 class="sub-title">Software skills</h3>
+          <ul class="apps">
+            <li class="app" style="--bg:#001E36;--fg:#31A8FF" title="Adobe Photoshop"><span>Ps</span><span class="sr">Adobe Photoshop</span></li>
+            <li class="app" style="--bg:#330000;--fg:#FF9A00" title="Adobe Illustrator"><span>Ai</span><span class="sr">Adobe Illustrator</span></li>
+            <li class="app" style="--bg:#00005B;--fg:#9999FF" title="Adobe After Effects"><span>Ae</span><span class="sr">Adobe After Effects</span></li>
+            <li class="app" style="--bg:#00005B;--fg:#9999FF" title="Adobe Premiere Pro"><span>Pr</span><span class="sr">Adobe Premiere Pro</span></li>
+            <li class="app" style="--bg:#00332B;--fg:#00E4BB" title="Adobe Audition"><span>Au</span><span class="sr">Adobe Audition</span></li>
+            <li class="app app-blender" title="Blender">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#E87D0D" d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.55-3.797-1.536a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.624"/>
+              </svg>
+              <span class="sr">Blender</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Coding skills</h3>
+          <p class="code-lead">Basic knowledge of</p>
+          <ul class="code-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E34F26" d="M2.5 1.5h19l-1.7 19.2L12 22.5l-7.8-1.8z"/><path fill="#F06529" d="M12 3.2v17.6l6.2-1.7 1.4-15.9z"/><path fill="none" stroke="#fff" stroke-width="1.9" d="M16.6 6.3H7.4l.45 4.9h8.3l-.5 5.4L12 17.6l-3.6-1-.25-2.4"/></svg>HTML</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1572B6" d="M2.5 1.5h19l-1.7 19.2L12 22.5l-7.8-1.8z"/><path fill="#33A9DC" d="M12 3.2v17.6l6.2-1.7 1.4-15.9z"/><path fill="none" stroke="#fff" stroke-width="1.9" d="M7.4 6.3h9.2l-.45 4.9H8.6m7.55 0-.5 5.4L12 17.6l-3.6-1-.25-2.4"/></svg>CSS</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4B8BBE" d="M11.9 1.5c-3.6 0-3.4 1.6-3.4 1.6v1.7h3.5v.5H7.1S4.8 5 4.8 8.6s2 3.5 2 3.5h1.2v-1.7s-.1-2 2-2h3.5s1.9 0 1.9-1.8V3.5s.3-2-3.5-2z"/><path fill="#FFD43B" d="M12.1 22.5c3.6 0 3.4-1.6 3.4-1.6v-1.7H12v-.5h4.9s2.3.3 2.3-3.3-2-3.5-2-3.5H16v1.7s.1 2-2 2h-3.5s-1.9 0-1.9 1.8v3.1s-.3 2 3.5 2z"/><circle cx="10.1" cy="3.4" r=".65" fill="#fff"/><circle cx="13.9" cy="20.6" r=".65" fill="#fff"/></svg>Python</li>
+          </ul>
+        </div>
+      </div>
+      <ul class="capsules">
+        <li>Motion design</li>
+        <li>Package design</li>
+        <li>SaaS</li>
+        <li>Talking head video expert</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME: experience + language + hobbies ============ -->
+<section class="resume-lower">
+  <div class="wrap lower-grid">
+    <div class="left-col">
+      <div class="exp-panel">
+        <h2 class="sec-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <span class="yr">2026</span>
+            <div>
+              <p class="t-title">Video Editor</p>
+              <p class="t-sub">Full-time video editor</p>
+              <p class="t-co">TechXR</p>
+            </div>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <span class="yr">2026</span>
+            <div>
+              <p class="t-title">Graphic Designer (feat. Video Editor)</p>
+              <p class="t-sub">Mostly graphic design work, plus some video edits</p>
+              <p class="t-co">Symbiosis Medical Center, Dubai</p>
+            </div>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <span class="yr">2025</span>
+            <div>
+              <p class="t-title">AI Video &amp; Content Creation</p>
+              <p class="t-co">TeamK</p>
+            </div>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <span class="yr">2025</span>
+            <div>
+              <p class="t-title">Freelance</p>
+              <p class="t-sub">Graphic design and video editing</p>
+            </div>
+          </li>
+        </ol>
+        <ul class="capsules capsules-dark">
+          <li>Storytelling</li>
+          <li>Fast turnaround</li>
+          <li>Detail-oriented</li>
+          <li>Team player</li>
+        </ul>
+      </div>
+
+      <!-- ============ ACTIVITIES (disabled) ============
+           To enable: delete this opening comment line and the closing "END ACTIVITIES" line below.
+      <div class="activities">
+        <h2 class="sec-title sec-title-dark">Activities</h2>
+        <ol class="timeline timeline-light">
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <span class="yr">[Year]</span>
+            <div>
+              <p class="t-title">[Event or activity name]</p>
+              <p class="t-sub">[Your role or what you did]</p>
+            </div>
+          </li>
+          <li>
+            <span class="mark" aria-hidden="true"></span>
+            <span class="yr">[Year]</span>
+            <div>
+              <p class="t-title">[Event or activity name]</p>
+              <p class="t-sub">[Your role or what you did]</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      ============ END ACTIVITIES ============ -->
+    </div>
+
+    <div class="right-col">
+      <div class="lang">
+        <h2 class="sec-title sec-title-dark">Language</h2>
+        <dl class="lang-list">
+          <div><dt>Hindi</dt><dd>Native</dd></div>
+          <div><dt>English</dt><dd>Fluent</dd></div>
+        </dl>
+      </div>
+
+      <div class="hobbies">
+        <h2 class="sec-title sec-title-dark">Hobbies &amp; interests</h2>
+        <ul class="hobby-list">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(45 13 11)"><path d="M10.4 1h5.2a.9.9 0 0 1 .9.9V13l-1.6 1.6h-3.8L9.5 13V1.9a.9.9 0 0 1 .9-.9z"/><path d="M13 14.6V22"/></g><circle cx="5.2" cy="6" r="2.9" fill="currentColor"/><path d="M3.1 4.3q3 .8 4 3.8" stroke="#E1F2FA" stroke-width="1.1"/></svg>
+            Cricket
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 7.5h11a4.5 4.5 0 0 1 4.4 5.4l-.5 2.5a2.8 2.8 0 0 1-4.8 1.4L15 15H9l-1.6 1.8a2.8 2.8 0 0 1-4.8-1.4l-.5-2.5a4.5 4.5 0 0 1 4.4-5.4z"/><path d="M7.5 10v3.5M5.75 11.75h3.5"/><circle cx="15.5" cy="11" r=".6" fill="currentColor"/><circle cx="17.5" cy="13" r=".6" fill="currentColor"/></svg>
+            Gaming
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 14h3v7H5.5A1.5 1.5 0 0 1 4 19.5zM20 14h-3v7h1.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>
+            Listening<br>to music
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17" r="3.2"/><circle cx="19" cy="17" r="3.2"/><path d="M5 17l5.5-2.6H15l2.4-3.2M19 17l-2.6-7.6"/><path d="M2.5 10l6 1.9 2.6-2.8h4.1l1.2.3 3.4 2.2-2.2 2"/></svg>
+            Sports bike riding
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <h2 class="sec-title">Selected work</h2>
+      <div class="work-note">
+        <p>Ad films, product reels and fan edits.</p>
+        <p class="sound-tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip-hover">Click a video for sound, then hover to switch</span><span class="tip-touch">Tap a video to unmute</span></p>
+      </div>
+    </div>
+    <ul class="work-grid">
+      <li class="work-item feature">
+        <a class="vcard" href="https://www.youtube.com/watch?v=AAsIpNb-tQM" target="_blank" rel="noopener" data-yt="AAsIpNb-tQM">
+          <img src="assets/work/AAsIpNb-tQM.jpg" alt="" loading="lazy" decoding="async">
+          <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+          <span class="sr-only">Play Shri Kedarnath in 3D VR with sound</span>
+        </a>
+        <p class="w-title"><a href="https://www.youtube.com/watch?v=AAsIpNb-tQM" target="_blank" rel="noopener">Shri Kedarnath in 3D VR<svg class="yt-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.1 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.1z"/><path fill="#fff" d="M9.6 15.3V8.7L15.8 12z"/></svg><span class="sr-only"> (watch on YouTube)</span></a></p>
+        <p class="w-cat">Ad film for TechXR</p>
+      </li>
+      <li class="work-item reel">
+        <a class="vcard" href="https://www.youtube.com/watch?v=oqb_HQt98eg" target="_blank" rel="noopener" data-yt="oqb_HQt98eg">
+          <img src="assets/work/oqb_HQt98eg.jpg" alt="" loading="lazy" decoding="async">
+          <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+          <span class="sr-only">Play 360° view in 3D</span>
+        </a>
+        <p class="w-title"><a href="https://www.youtube.com/watch?v=oqb_HQt98eg" target="_blank" rel="noopener">360° view in 3D<svg class="yt-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.1 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.1z"/><path fill="#fff" d="M9.6 15.3V8.7L15.8 12z"/></svg><span class="sr-only"> (watch on YouTube)</span></a></p>
+        <p class="w-cat">Product reel for TechXR</p>
+      </li>
+      <li class="work-item reel">
+        <a class="vcard" href="https://www.youtube.com/watch?v=YMBubyaAYO0" target="_blank" rel="noopener" data-yt="YMBubyaAYO0">
+          <img src="assets/work/YMBubyaAYO0.jpg" alt="" loading="lazy" decoding="async">
+          <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+          <span class="sr-only">Play 7 books, 7 kaand</span>
+        </a>
+        <p class="w-title"><a href="https://www.youtube.com/watch?v=YMBubyaAYO0" target="_blank" rel="noopener">7 books, 7 kaand<svg class="yt-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.1 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.1z"/><path fill="#fff" d="M9.6 15.3V8.7L15.8 12z"/></svg><span class="sr-only"> (watch on YouTube)</span></a></p>
+        <p class="w-cat">Ramayana reel for TechXR</p>
+      </li>
+      <li class="work-item reel">
+        <a class="vcard" href="https://www.youtube.com/watch?v=EDRICgjX8X4" target="_blank" rel="noopener" data-yt="EDRICgjX8X4" data-ar="square">
+          <img src="assets/work/EDRICgjX8X4.jpg" alt="" loading="lazy" decoding="async">
+          <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+          <span class="sr-only">Play I believe we did it</span>
+        </a>
+        <p class="w-title"><a href="https://www.youtube.com/watch?v=EDRICgjX8X4" target="_blank" rel="noopener">I believe we did it<svg class="yt-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.1 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.1z"/><path fill="#fff" d="M9.6 15.3V8.7L15.8 12z"/></svg><span class="sr-only"> (watch on YouTube)</span></a></p>
+        <p class="w-cat">Oppenheimer fan edit</p>
+      </li>
+      <li class="work-item reel">
+        <a class="vcard" href="https://www.youtube.com/watch?v=RmhxnO-rasY" target="_blank" rel="noopener" data-yt="RmhxnO-rasY" data-ar="square">
+          <img src="assets/work/RmhxnO-rasY.jpg" alt="" loading="lazy" decoding="async">
+          <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg></span>
+          <span class="sr-only">Play Best Spider-Man?</span>
+        </a>
+        <p class="w-title"><a href="https://www.youtube.com/watch?v=RmhxnO-rasY" target="_blank" rel="noopener">Best Spider-Man?<svg class="yt-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.1 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.1z"/><path fill="#fff" d="M9.6 15.3V8.7L15.8 12z"/></svg><span class="sr-only"> (watch on YouTube)</span></a></p>
+        <p class="w-cat">Andrew Garfield fan edit</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER / CONTACT ============ -->
+<footer class="footer" id="contact">
+  <div class="wrap footer-grid">
+    <div>
+      <h2 class="footer-title"><span class="w"><span>Have</span></span> <span class="w"><span>a</span></span> <span class="w"><span>video</span></span> <span class="w"><span>or</span></span> <span class="w"><span>design</span></span> <span class="w"><span>project?</span></span></h2>
+      <a class="footer-mail" href="mailto:nihaledits16@gmail.com">nihaledits16@gmail.com</a>
+    </div>
+    <ul class="footer-socials">
+      <li><a href="https://www.linkedin.com/in/nihalsuryawanshi" target="_blank" rel="noopener"><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0A66C2"/><path fill="#fff" d="M7.1 5.4a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4zM5.6 10h3v8.6h-3zM10.5 10h2.9v1.2h.04c.4-.76 1.38-1.56 2.85-1.56 3.05 0 3.6 2 3.6 4.62v4.34h-3v-3.85c0-.92-.02-2.1-1.28-2.1-1.28 0-1.48 1-1.48 2.03v3.92h-3z"/></svg><span class="handle">nihalsuryawanshi</span><span class="plat">LinkedIn</span></a></li>
+      <li><a href="https://www.instagram.com/nihal_aep" target="_blank" rel="noopener"><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="ig-grad" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".05" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig-grad)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="15.9" cy="8.1" r=".95" fill="#fff"/></svg><span class="handle">@nihal_aep</span><span class="plat">Instagram</span></a></li>
+      <li><a href="https://youtube.com/@nihal_cc" target="_blank" rel="noopener"><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.1 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.1z"/><path fill="#fff" d="M9.6 15.3V8.7L15.8 12z"/></svg><span class="handle">@nihal_cc</span><span class="plat">YouTube</span></a></li>
+    </ul>
+  </div>
+  <p class="wrap footer-base">© 2026 Nihal Suryawanshi</p>
+</footer>
+
+</body>
+</html>
